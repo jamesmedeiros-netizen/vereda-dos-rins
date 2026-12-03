@@ -34,7 +34,7 @@ window.ambulatorio = (() => {
       + link('print/minhas-perguntas.pdf','Folha para minha pergunta','secondary','chat')
       + link('print/medicamentos.html','Ficha dos meus remédios','secondary','list')
       + link('print/cuidador.html','Ficha de quem cuida','secondary','people')
-      + '</div><details><summary>Cartões com QR da demonstração privada</summary><p>O QR abre a demonstração para quem tem acesso autorizado. Para levar para casa, ofereça as fichas em papel.</p><div class="amb-botoes">'
+      + '</div><details><summary>Cartões com QR da demonstração</summary><p>O QR abre a demonstração pública no celular. Para levar para casa, ofereça as fichas em papel.</p><div class="amb-botoes">'
       + link('print/cartao.pdf','Cartão frente e verso','secondary','download')
       + link('print/cartoes-a4.pdf','Vários cartões em A4','secondary','print')
       + '</div></details></section>';
