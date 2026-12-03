@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 275" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Caixa de comprimidos usada como exemplo</title>
+<desc id="descricao">Três círculos numerados indicam o nome Substância A, a concentração 10 mg e o campo de validade VAL. 08/2030. A posição dessas informações varia conforme a embalagem.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1c3e34}
+.numero{font-size:20px;fill:white;font-weight:700;text-anchor:middle}
+.ponto{fill:#265541;stroke:#fffef4;stroke-width:2.5}
+.marca{fill:none;stroke:#95421c;stroke-width:3;opacity:0;stroke-dasharray:8 4}
+g:target .marca{opacity:1}
+</style>
+<ellipse cx="244" cy="244" rx="207" ry="10" fill="#ded8c7"/>
+<path d="M55 71 102 40h326l-46 31Z" fill="#e8dec4" stroke="#586052" stroke-linejoin="round" stroke-width="2"/>
+<path d="M382 71 428 40v164l-46 32Z" fill="#d2c9b1" stroke="#586052" stroke-linejoin="round" stroke-width="2"/>
+<path d="m401 68 15-10v125l-15 11Z" fill="#ddd5c0"/>
+<rect x="55" y="71" width="327" height="165" rx="3" fill="#fffdf3" stroke="#586052" stroke-width="2"/>
+<path d="M57 73h323v24H57z" fill="#315947"/>
+<text x="76" y="90" style="fill:white;font-size:13px;letter-spacing:1.6px;font-weight:bold">CAIXA DE EXEMPLO</text>
+<g id="nome">
+  <rect class="marca" x="75" y="103" width="284" height="39" rx="5"/>
+  <circle class="ponto" cx="95" cy="123" r="14"/><text class="numero" x="95" y="130">1</text>
+  <text x="124" y="132" font-size="30" font-weight="bold">Substância A</text>
+</g>
+<g id="concentracao">
+  <rect class="marca" x="75" y="145" width="284" height="37" rx="5"/>
+  <circle class="ponto" cx="95" cy="162" r="14"/><text class="numero" x="95" y="169">2</text>
+  <text x="124" y="170" font-size="27" font-weight="bold">10 mg</text>
+</g>
+<g id="validade">
+  <rect class="marca" x="75" y="186" width="284" height="37" rx="5"/>
+  <circle class="ponto" cx="95" cy="204" r="14"/><text class="numero" x="95" y="211">3</text>
+  <text x="124" y="211" font-size="22" font-weight="bold" letter-spacing="1">VAL. 08/2030</text>
+</g>
+</svg>

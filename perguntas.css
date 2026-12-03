@@ -1,0 +1,34 @@
+.pg-ferramenta{max-width:54rem;padding-bottom:1.4rem}
+.pg-ferramenta h1{font-size:clamp(1.95rem,5vw,3rem);hyphens:manual}
+.pg-cab{margin-bottom:1.3rem}.pg-cab .lede{margin:.7rem 0}
+.pg-campo{margin:0;padding:0;border:0;min-width:0}.pg-campo legend{font:700 1.25rem/1.4 var(--sans);color:var(--ink);margin-bottom:.8rem}
+.pg-opcao{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:12px;margin:.55rem 0;background:var(--surface);padding:0 .4rem 0 0}
+.pg-opcao:has(:checked){border:2px solid var(--green);background:#edf1df;padding-right:calc(.4rem - 1px)}
+.pg-opcao label{flex:1;display:flex;align-items:center;gap:.65rem;cursor:pointer;min-height:60px;padding:.65rem .75rem;font-weight:650;line-height:1.45;min-width:0}
+.pg-opcao input{flex:none;accent-color:var(--green);width:1.32rem;height:1.32rem;margin:0}
+.pg-opcao:has(:disabled) label{cursor:default}
+.pg-simbolo{display:inline-grid;place-items:center;color:var(--green);flex:none}
+.pg-som{min-width:44px;min-height:44px}.pg-opcao .pg-som{padding:.48rem;flex:none}
+.pg-contagem{margin:1rem 0 .4rem;color:var(--green);font-weight:700}
+.pg-acoes{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.pg-acoes [hidden]{display:none}.pg-acoes button:disabled{background:#e0e3d8;color:#515c51;border:1px solid #b7c0af;box-shadow:none;cursor:default}
+.pg-dupla{padding:.35rem .75rem;background:#edf0df;border-radius:8px;margin:1rem 0}
+.pg-dupla svg{margin:0 .3rem}.pg-dupla p{line-height:1.55}.pg-aviso{font-size:.94rem;margin:.7rem 0}
+.pg-folha{padding:clamp(1rem,4vw,2.5rem);background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--green);border-radius:12px}
+.pg-folha header>p{margin-top:.7rem}.pg-cartao-lista{list-style:none;margin:.8rem 0 0;padding:0}
+.pg-pergunta{margin:0;padding:1.1rem 0;border-top:1px solid var(--line)}.pg-pergunta p{font:700 clamp(1.48rem,3.1vw,2.3rem)/1.23 var(--serif);color:var(--ink);overflow-wrap:anywhere}.pg-pergunta .pg-som{margin-top:.3rem}
+.pg-papel{display:none}
+@media(max-width:550px){.pg-opcao label{gap:.4rem;padding:.55rem .38rem}.pg-opcao label span:last-child{overflow-wrap:anywhere}.pg-opcao .pg-som{flex-direction:column;font-size:.8rem;gap:.08rem}.pg-simbolo svg{width:1rem;height:1rem}}
+@media print{
+ @page{size:A4 portrait;margin:13mm}
+ body:has(.pg-mostrar)>:not(main),main:has(.pg-mostrar) .pg-tela{display:none!important}
+ html:has(.pg-mostrar),body:has(.pg-mostrar),main:has(.pg-mostrar),main:has(.pg-mostrar)>.page,.pg-mostrar,.pg-folha{width:auto!important;max-width:none!important;min-height:0!important;height:auto!important;border:0!important;border-radius:0!important;margin:0!important;padding:0!important;box-shadow:none!important;background:white!important;color:black!important}
+ .pg-folha *{color:#111!important;box-shadow:none!important}
+ .pg-papel{display:block}.pg-folha header{border-bottom:2pt solid #111;padding-bottom:4mm}
+ .pg-ferramenta .pg-folha h1{font:700 23pt/1.18 Georgia,serif;margin:3mm 0}
+ .pg-folha header span,.pg-folha header p,.pg-folha footer,.pg-resposta span{font:11pt/1.3 Arial,sans-serif}
+ .pg-cartao-lista{margin:0;padding:0}.pg-pergunta{border:0;padding:8mm 0 1mm;break-inside:avoid}
+ .pg-pergunta p{font:700 17pt/1.3 Arial,sans-serif;color:#111}
+ .pg-resposta{margin-top:3mm}.pg-resposta i{display:block;border-bottom:.65pt solid #777;height:10mm}
+ .pg-folha footer{margin-top:9mm;font-size:9.5pt}
+}
